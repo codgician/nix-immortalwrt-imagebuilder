@@ -1,14 +1,14 @@
 # 25.12.2 package feeds for powerpc64_e5500
 {
   sha256sums = {
-    hash = "sha256-hgU1bK7c0E2MmsL6ZbFIp3y15sIJkeXaJALxjQnBbiE=";
+    hash = "sha256-Kp0HCicNjp4V7a9e18LlmpiLN9x+MmjM69uOOVK3Wng=";
     name = "powerpc64_e5500-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/base/";
     sourceInfo = {
-      hash = "sha256-u++T3B+/14d5tixxKjigjy305TC7V0yYa0NFlLxORNw=";
+      hash = "sha256-EiICX3aLSetvxiQiDfUx0qRI07mZf8vY6KUyimrlno4=";
       name = "powerpc64_e5500-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/luci/";
     sourceInfo = {
-      hash = "sha256-7MXwFSy+K+qgb4fIHhTiTaX8iqjzaJ76S1LrX45lDsA=";
+      hash = "sha256-bs6G3f+WOdJx1zsApc4rqJLPThQB0IZ+cpvAxU8buog=";
       name = "powerpc64_e5500-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/packages/";
     sourceInfo = {
-      hash = "sha256-B8vgxntQydOwNKaHeDVW0ow3KCGphQzmtPhoZg4k6/o=";
+      hash = "sha256-jYm9ZwipXRVxkHQgh1RCctgH/Ni0dNTXfb+Ugwk37l0=";
       name = "powerpc64_e5500-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/routing/";
     sourceInfo = {
-      hash = "sha256-k8BJcHF1b+38QUDj7pfFRg9Tz9VQ4/ncKd1PzsoFB/o=";
+      hash = "sha256-PmEURdD9hZxUgeefKLUEd2xXJUz9rgZNKZFzOiBeoF4=";
       name = "powerpc64_e5500-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/telephony/";
     sourceInfo = {
-      hash = "sha256-9eIcyGsh/hwlfbQHM1SCRzNJI7fDpYFO53ZoClbNHJ8=";
+      hash = "sha256-hO9ogX2hsbEeiaolLMtLMIFe2AZJBEiaLupJdK36QPc=";
       name = "powerpc64_e5500-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc64_e5500/telephony/packages.adb";
     };

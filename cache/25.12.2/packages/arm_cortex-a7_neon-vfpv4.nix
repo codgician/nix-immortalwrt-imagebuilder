@@ -1,14 +1,14 @@
 # 25.12.2 package feeds for arm_cortex-a7_neon-vfpv4
 {
   sha256sums = {
-    hash = "sha256-LMVF5e5N/lbI8glh67AUXw4ITbPbL0RKl9eIb5jePN0=";
+    hash = "sha256-okKUQtJIsyFqoXpWS5CEUACcpTIMUw1iBz1NPNxedig=";
     name = "arm_cortex-a7_neon-vfpv4-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/base/";
     sourceInfo = {
-      hash = "sha256-5eKW6GL8Zt07S//+BijvI/4mK/LkmxeG8xYc8wzYfz4=";
+      hash = "sha256-EPvRUFnmIYzMGiICWEXcqaZdBJTBuYI91sTlp6vfvoQ=";
       name = "arm_cortex-a7_neon-vfpv4-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/luci/";
     sourceInfo = {
-      hash = "sha256-3W+eLaxDzm8XyUWC01urWV15A+EBaKBuMjPBocYXNtI=";
+      hash = "sha256-7+R78Vc23odh01TdzkXTGInnxRhgqgBioTvv3KFSk1g=";
       name = "arm_cortex-a7_neon-vfpv4-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/packages/";
     sourceInfo = {
-      hash = "sha256-ClpZc8+NAt4YAeWsWzS8cZa5HIfXvuU3dkSV1N96Q+w=";
+      hash = "sha256-chAnoNXsJ0bl4IpnKJiwQT2gPEz+6qI+Lj2XKAM+grI=";
       name = "arm_cortex-a7_neon-vfpv4-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/routing/";
     sourceInfo = {
-      hash = "sha256-26MvhNnVJ5YqVFdwGDnwRnjTKiP+0KxUoWmjT2o3Ctk=";
+      hash = "sha256-1551V+ET0gtXbzIDOwqoEoBjtAs7uAAgeABaz35BLlA=";
       name = "arm_cortex-a7_neon-vfpv4-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/telephony/";
     sourceInfo = {
-      hash = "sha256-MVu4ardBmMdiHEusFjIFHnYmM2UuT6MrAnDo0i9g0Lc=";
+      hash = "sha256-rpvF4TSeQAgqm/C2FQNZsqmIINsoUo9wuhhJXQljYHY=";
       name = "arm_cortex-a7_neon-vfpv4-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7_neon-vfpv4/telephony/packages.adb";
     };

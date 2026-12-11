@@ -1,14 +1,14 @@
 # 25.12.0 package feeds for mipsel_24kc
 {
   sha256sums = {
-    hash = "sha256-kOxyT78SSs3e5q0ZDFR5qxYqsKbwUbsK1A5UhohbWEc=";
+    hash = "sha256-7lehKy6s7NSJX7S3vB7t/pPGAaxss+KHxBp/s5bNltU=";
     name = "mipsel_24kc-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/base/";
     sourceInfo = {
-      hash = "sha256-LWLwDqUsI39t/auij51PmNrNjPRN7Y0keLvy/16HfAw=";
+      hash = "sha256-4RmhBc5WBQ1Y847BgCGOqc117x8ckgnmgGJhaufwXlM=";
       name = "mipsel_24kc-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/luci/";
     sourceInfo = {
-      hash = "sha256-5e2na7SWpBTszcy7M0IzgPT3kIn1a7TA+2t1E9femuc=";
+      hash = "sha256-0ZUKLLFd429Ugm/btwmCIQwAiCv+qCcZP0EAxfYLZrw=";
       name = "mipsel_24kc-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/packages/";
     sourceInfo = {
-      hash = "sha256-ONRnkRSgVZi1E+PhQHAlJpQYRUFei13cqLm+Figz5qA=";
+      hash = "sha256-S9EG3LwIiUobckfuGppPm9FWwHuRlKJvLqJ7V3hCDFI=";
       name = "mipsel_24kc-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/routing/";
     sourceInfo = {
-      hash = "sha256-KrSoyw9IA0OtAz+w9xC0C8YHBh3S8QvButsBwsjMrA8=";
+      hash = "sha256-UqIEahpwcrPTNFIh9MYaYJQWW6n6czqHPpcpiH33xEY=";
       name = "mipsel_24kc-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/telephony/";
     sourceInfo = {
-      hash = "sha256-XtubmsencWc4SRyUBHnt8HPHSV9/cdewbF3v/djj2eg=";
+      hash = "sha256-+QRXaIpPGmLnMCjLmMcwd6ntDGteGnTi+AZ0yLKWYJo=";
       name = "mipsel_24kc-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mipsel_24kc/telephony/packages.adb";
     };
