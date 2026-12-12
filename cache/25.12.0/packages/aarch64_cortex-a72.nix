@@ -1,14 +1,14 @@
 # 25.12.0 package feeds for aarch64_cortex-a72
 {
   sha256sums = {
-    hash = "sha256-G/U1UWAu06AeYX2zYe3wpt/PkiidArOZE6F879fIKrw=";
+    hash = "sha256-Hy8Wh97IA+L+9mLZ55Gal8Awd5nnZqs2JHi+Ug1G0gQ=";
     name = "aarch64_cortex-a72-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/base/";
     sourceInfo = {
-      hash = "sha256-+tdpeDEHKW+bJCE5svf8W1D1nNBDyAvAFjDw1JIjk3w=";
+      hash = "sha256-O3WVnwezRrxxIs714gi4SoguEUDaId3I2uPs4VdaT+g=";
       name = "aarch64_cortex-a72-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/luci/";
     sourceInfo = {
-      hash = "sha256-ae2xtHBMXY/Tw4RD3jykf8yYm71wJ8yHLEk3q7A1PFE=";
+      hash = "sha256-N+lHmxjqykFA58zy0pu2s/mqnyckTNIQgZoBQ8rTdxo=";
       name = "aarch64_cortex-a72-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/packages/";
     sourceInfo = {
-      hash = "sha256-ybNexKGXYVSvN+g1ImzNNn8Ps5+UKElZE7s7QQplIFI=";
+      hash = "sha256-TQyC4v1YW5n/krDRjRtFp2AuSeoDyEWWDEbti6BVV6I=";
       name = "aarch64_cortex-a72-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/routing/";
     sourceInfo = {
-      hash = "sha256-B+UYb90ED35G0sKLN/5MSS14o/cPKVFMwSlxsiUrnl0=";
+      hash = "sha256-2bYjdV3psZ7jEAMg44xUwQ1FynShYvQxLg6qI+8GOXQ=";
       name = "aarch64_cortex-a72-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/telephony/";
     sourceInfo = {
-      hash = "sha256-YfGi1P23ObSyfDFjpapqGUpjTlRZmiooT5r4O1e8y3E=";
+      hash = "sha256-q3xbGLT5iZRLB2cx8FOWqeet8qTy8bb1odNGx5085kU=";
       name = "aarch64_cortex-a72-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/aarch64_cortex-a72/telephony/packages.adb";
     };
