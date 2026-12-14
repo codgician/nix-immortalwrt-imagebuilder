@@ -1,14 +1,14 @@
 # snapshot package feeds for arm_arm926ej-s
 {
   sha256sums = {
-    hash = "sha256-UqA8Ffyd9NSZBqsS8GR19V6HgZJB7Ex/uDhQVe3YYOQ=";
+    hash = "sha256-0kvjwYt7gmph9w73TfxOk+wehiElVexOI/wMjoDtfLA=";
     name = "arm_arm926ej-s-sha256sums";
     url = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/base/";
     sourceInfo = {
-      hash = "sha256-sBnwC0rMfEo7ivSbLz0AdHk6154mYbzHQXuj1QomASI=";
+      hash = "sha256-uxH/d9ZD6+rwA7DSbJGaPB3IgZ0Iip5adI5vjTahK7Y=";
       name = "arm_arm926ej-s-base-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/luci/";
     sourceInfo = {
-      hash = "sha256-8KehCulf/OEQHWkDN0xSKuSVORNjbF3/OpaXjx8kO2g=";
+      hash = "sha256-8HCcZJfjK3EjSncli0Zc9fdYBThOuwsI+aCtLm3QxHg=";
       name = "arm_arm926ej-s-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/packages/";
     sourceInfo = {
-      hash = "sha256-eWvEhr9XvVsUTvPDFOY2nI1ClLLnX/iiCJ5MMNR8T2g=";
+      hash = "sha256-ZGYuXoE/NeB2MTTBp7gov6zTy6GwOuZqc9vV69lgF3w=";
       name = "arm_arm926ej-s-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/routing/";
     sourceInfo = {
-      hash = "sha256-e1DvBKXLRJrcA4x7OrXRnE8lMZG0nQEcvyf0MTyTDEw=";
+      hash = "sha256-0gMD2MQqllpeBZSJ2nwmf6qpLOqZHdURRZJk202dqDk=";
       name = "arm_arm926ej-s-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/telephony/";
     sourceInfo = {
-      hash = "sha256-XdUwx5elphkPvUwr/GGceoBFVPHt7Suu3WGDJfwnrNE=";
+      hash = "sha256-0tJ4i60mD55WaRz4qwkE9ZK5Z8upBFvOvNm2tFDdRNw=";
       name = "arm_arm926ej-s-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_arm926ej-s/telephony/packages.adb";
     };

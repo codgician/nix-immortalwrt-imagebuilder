@@ -1,14 +1,14 @@
 # snapshot package feeds for aarch64_generic
 {
   sha256sums = {
-    hash = "sha256-Fs77bN+2+LDeSDmR9+QgngU6nIhigRZLg+6pY6wbRmg=";
+    hash = "sha256-RpFqBv5zUPACn2zR2ud8+DynpQ4QOYBRacTK21eo0m0=";
     name = "aarch64_generic-sha256sums";
     url = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/base/";
     sourceInfo = {
-      hash = "sha256-orFFsrl3ujThEHHqPIMAI0um2MsBeaOQes073SoGE9o=";
+      hash = "sha256-FlwNouQjKzE8dHVu8Tb2489exd4mWfU9rL3zJMQ/gC8=";
       name = "aarch64_generic-base-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/luci/";
     sourceInfo = {
-      hash = "sha256-5C5+xMPuB7sl73ZGseS4sXT5rCidI5K9rFQJyCJzShc=";
+      hash = "sha256-p1t3tmY2EL6Px/yWZoMfSNzHKsF1qQRmkXDkc/HVrzI=";
       name = "aarch64_generic-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/packages/";
     sourceInfo = {
-      hash = "sha256-IC8j+PK3lyd13DzM0XSzphsBF28cjqSKeyhBUXD37mk=";
+      hash = "sha256-Bl+YyGgl1NELQFWFikhrxvSebhhN1UkktvVYqP7HHPo=";
       name = "aarch64_generic-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/routing/";
     sourceInfo = {
-      hash = "sha256-nsZq8Sw+2l2PVtttf2WIby11At8cqCLrmPnfw0IVVmM=";
+      hash = "sha256-cIS7xTNGAi+Eh5B0TZ3HwJm0vx4yLKS78i9ylPWEUT8=";
       name = "aarch64_generic-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/telephony/";
     sourceInfo = {
-      hash = "sha256-h0El39vF2GtF8+SeUpKaw4aXz2bkMWLfrfP2kF8+ZF4=";
+      hash = "sha256-aYHZM2YE/LWmbVtdMEKHhNs6eW+omXZsWOWtTbdTnoM=";
       name = "aarch64_generic-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/aarch64_generic/telephony/packages.adb";
     };
