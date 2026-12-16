@@ -1,14 +1,14 @@
 # snapshot package feeds for arm_cortex-a5_vfpv4
 {
   sha256sums = {
-    hash = "sha256-pOMNOvfK39hdd9MC73oWXULufPBOuruqN9OqcNG360M=";
+    hash = "sha256-jOCcky8IAis5vZHcBGPKtkheDs78fSquFJcoSNAWzxY=";
     name = "arm_cortex-a5_vfpv4-sha256sums";
     url = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/base/";
     sourceInfo = {
-      hash = "sha256-L70dDpzxrRte29bd+ae/kZO1d2/zvv3HQoFZCtzSums=";
+      hash = "sha256-3tZro7n7umDcJ/syFguR8/15oYt0CHSL1wp7OUENsp8=";
       name = "arm_cortex-a5_vfpv4-base-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/luci/";
     sourceInfo = {
-      hash = "sha256-RwZupcH3RdO1h4s9cAgfRgMFmuFwI1FBqKAq9ABNrjs=";
+      hash = "sha256-ixr3treew7kHLFEoLCMM03jJo/I8orK2V+/QARzvFhA=";
       name = "arm_cortex-a5_vfpv4-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/packages/";
     sourceInfo = {
-      hash = "sha256-UJkdxJhpPkhjqq5h4pGBk8JYk3pp2OMzXg/IeThrrQU=";
+      hash = "sha256-6W8VN+9C/38ZGDHYh0skFO9+TCec5J8mKTfktCK2DZA=";
       name = "arm_cortex-a5_vfpv4-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/routing/";
     sourceInfo = {
-      hash = "sha256-funhHsSEyObfqzuwFue1KKXokWNBvZdUuAvZzfHt2p8=";
+      hash = "sha256-BF8/Ocby0djync085OBKt75tHJEsk5efkZjQJxTy9kI=";
       name = "arm_cortex-a5_vfpv4-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/telephony/";
     sourceInfo = {
-      hash = "sha256-AUEaqpcq9sB9tpKvu0q39ntJYMkwF9YlyWgk9P0pGOU=";
+      hash = "sha256-/SBXd8xJcPe27LB+pd4wjhRycj4+s/sOT1teefz4ucM=";
       name = "arm_cortex-a5_vfpv4-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/arm_cortex-a5_vfpv4/telephony/packages.adb";
     };

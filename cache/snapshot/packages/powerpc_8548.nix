@@ -1,14 +1,14 @@
 # snapshot package feeds for powerpc_8548
 {
   sha256sums = {
-    hash = "sha256-HNOGax1LQGqD7i+2VLmS1PI3HyiDlFMTxwwcQCiWeh8=";
+    hash = "sha256-ocP6Rt6XjRUU9SJ5IfHyXLbV1e9eKAGHAaWuj4f7NWs=";
     name = "powerpc_8548-sha256sums";
     url = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/base/";
     sourceInfo = {
-      hash = "sha256-YXkYWaDMzMKezonz+Aoj6I+gbwImqM8/8C0nh7secEo=";
+      hash = "sha256-CuELWtVsDahZc8qEF5Kfweki835qH0ejWTrt5lKLp08=";
       name = "powerpc_8548-base-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/luci/";
     sourceInfo = {
-      hash = "sha256-EXtI2IH2qz/d01mDxIPeH2rg5E54f6FLPavNiQ1dGtQ=";
+      hash = "sha256-a2wT9pQdWW++f85xKsjtTcvlMaChSmUcEcwhvENyN3E=";
       name = "powerpc_8548-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/packages/";
     sourceInfo = {
-      hash = "sha256-D06c5KYbvPRQm6PTk1FvrZKxgZF+R++zVfZNxXaLHTs=";
+      hash = "sha256-TsAnSeVXD5sFVI6xiQaGurvnW3AVDcXZZc1yseKvTJU=";
       name = "powerpc_8548-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/routing/";
     sourceInfo = {
-      hash = "sha256-jwcsEJTdNV1Yw74SzczS0hH8bNsWAvq71gHyFIUV790=";
+      hash = "sha256-VMz6IA8vCjJLMtR+Fxr0EOD/1H1vdAWuABJIDGGrOwM=";
       name = "powerpc_8548-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/telephony/";
     sourceInfo = {
-      hash = "sha256-yLq4NxzmHsJTPKMpM7Xwki0ydrAJBG6GuKmQBd3ErU0=";
+      hash = "sha256-TsrRaFzRDfwTZcuVzyFhF22cNiyJPz48sc2cBMU9LS0=";
       name = "powerpc_8548-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/snapshots/packages/powerpc_8548/telephony/packages.adb";
     };
