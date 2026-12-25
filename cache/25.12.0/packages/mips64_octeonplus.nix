@@ -1,14 +1,14 @@
 # 25.12.0 package feeds for mips64_octeonplus
 {
   sha256sums = {
-    hash = "sha256-z8b3DNT59oNQZ9vg7d2aMbrnCXyS2NDwxOZ5hf15Xyg=";
+    hash = "sha256-dg+QIHUERl3rmwWp6bJkJCqGL5UhZfdzEVesycofomI=";
     name = "mips64_octeonplus-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/base/";
     sourceInfo = {
-      hash = "sha256-PHEYHpeiLsnsgPCalsP/iCMU/ylRpB/WVHcVqh9rXck=";
+      hash = "sha256-M9M64XgBTR8PthYpady+IzJwbEySsmGT+cFCd1FQNGk=";
       name = "mips64_octeonplus-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/luci/";
     sourceInfo = {
-      hash = "sha256-zkIpFxLpQ8IkPIOWzjGPooCFaV8dF//84WuhCOJz0ro=";
+      hash = "sha256-2g8ChujnzeSSznBuEAldLwcBBJgDNguYmzYYXdlRfBU=";
       name = "mips64_octeonplus-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/packages/";
     sourceInfo = {
-      hash = "sha256-QByHqEdZt27k5IWeDVdUWq2Wp8X7I9aVOfjYggFimp4=";
+      hash = "sha256-0Fis28e1H70tRt5ImCH5F3fE11HXcYBPgfo5df3z0FM=";
       name = "mips64_octeonplus-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/routing/";
     sourceInfo = {
-      hash = "sha256-jz80wtHQygnOti+R2vzRBChGMoICpR0LEYiJ6fdG/go=";
+      hash = "sha256-/TqMo9r0vuGlItIqoxG+4QDXowZiINZRHzRXk4sRApI=";
       name = "mips64_octeonplus-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/telephony/";
     sourceInfo = {
-      hash = "sha256-4ocvZCZdb1WeiNfwUR9hfw6hhseJllV/L5kQxbv9wMA=";
+      hash = "sha256-a2XN9a55e4REIMmJDGwxXPAOlW9gJg4gwFHPvcWf9bo=";
       name = "mips64_octeonplus-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips64_octeonplus/telephony/packages.adb";
     };
