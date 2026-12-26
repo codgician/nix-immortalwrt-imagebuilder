@@ -1,14 +1,14 @@
 # 25.12.0 package feeds for mips_24kc
 {
   sha256sums = {
-    hash = "sha256-axdruSRkNYUdypf4tR1TjTsIP4jGzZ6lPK1nJ0i/mx8=";
+    hash = "sha256-5opR7bG6F1+JClNwvz8wfGrfSxJnYHsIZPsBu6p9EN0=";
     name = "mips_24kc-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/base/";
     sourceInfo = {
-      hash = "sha256-1H3TyPLNpIqJwE4qm5nYSZU4d5u7zG4uVBQY2+Th984=";
+      hash = "sha256-74Gh73WJSs1E5GH8yKfex4tv1Fk3RZ0qkaHuIa9tq7M=";
       name = "mips_24kc-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/luci/";
     sourceInfo = {
-      hash = "sha256-0Rqj3kpDbCklMSn/UQ+pgkr7saGTKk1S7TPMTwzUv1o=";
+      hash = "sha256-vAvR7MCLvDpgeDEu5rMS+LovmSRMZx58J6DdiqKs8+E=";
       name = "mips_24kc-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/packages/";
     sourceInfo = {
-      hash = "sha256-SR/wa04iim/hHABovrl6oBVodiu8P+dcJxS1XP/w5pY=";
+      hash = "sha256-zLzaU0vjipbdr3S11BsgugyZpTO8q/mHmaVUvuClcME=";
       name = "mips_24kc-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/routing/";
     sourceInfo = {
-      hash = "sha256-bAnLsFy29zKpfdIcp61y3VyaP2Y899KFetco4stCZBI=";
+      hash = "sha256-L9maybPRqeNXchjJC0RivF0ZzdUvVGxW11FDFpDwdFM=";
       name = "mips_24kc-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/telephony/";
     sourceInfo = {
-      hash = "sha256-SHUu0mPa8yEMOcnGSKQLdxQ0Dqx3KFprW6F/JCC0OC8=";
+      hash = "sha256-/dlUY+981sYd45c3ibDEgANYrIewLqhfvR7334mCC1c=";
       name = "mips_24kc-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/mips_24kc/telephony/packages.adb";
     };

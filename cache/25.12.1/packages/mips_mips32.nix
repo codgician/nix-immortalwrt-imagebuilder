@@ -1,7 +1,7 @@
 # 25.12.1 package feeds for mips_mips32
 {
   sha256sums = {
-    hash = "sha256-nZoa5bieJiIpq7I8Ey2gwRMlC5Zco++8xbNZNJEvJaQ=";
+    hash = "sha256-E+w9bQ+Qbopxog9nG7E+2jQC8BcKjGdN6WKgPjebg50=";
     name = "mips_mips32-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/sha256sums";
   };
