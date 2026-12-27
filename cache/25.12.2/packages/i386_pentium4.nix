@@ -1,14 +1,14 @@
 # 25.12.2 package feeds for i386_pentium4
 {
   sha256sums = {
-    hash = "sha256-Mte3dIVazhNtJNSXW/4dqOy8yGemtU+E+AtWnUDUcHg=";
+    hash = "sha256-SnL9KJOnoyDtvfwP/Ut85X06XOADFEQUD7wVQYMqII4=";
     name = "i386_pentium4-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/base/";
     sourceInfo = {
-      hash = "sha256-HQWGb9pggaRCk0Y6DUyoJaK+OCs55TmiEHsUVNtHJRE=";
+      hash = "sha256-HwI6m9dl7P972L/1VzO85FhVSI83Z+/ipxAEVLez23U=";
       name = "i386_pentium4-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/luci/";
     sourceInfo = {
-      hash = "sha256-xu2zKdPCSGzzqCUzvoWmPQjy0aCmmo9h5Oq9hVyI5rc=";
+      hash = "sha256-LbWsce+deOoleof66juaSOB1jec5oOQ15Sqmo8+fNTY=";
       name = "i386_pentium4-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/packages/";
     sourceInfo = {
-      hash = "sha256-gMkQzEBRotb/6QnmOdY8HiG28btq9PREr0CO7+6OkHM=";
+      hash = "sha256-3WNz2l00uUFNg9CIDFLMtP0wl9PYItWCx9YLuO/LiI8=";
       name = "i386_pentium4-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/routing/";
     sourceInfo = {
-      hash = "sha256-zBWThU4QL28GC4T904lPHcjz53NPL+wad1NYAifVwUc=";
+      hash = "sha256-9lKBbE8kBkYjiZeFN6Q85hfHCM5wzUTpbfC36t91UZ0=";
       name = "i386_pentium4-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/telephony/";
     sourceInfo = {
-      hash = "sha256-dnqhu8gTBlLsfiWPgeXQTOJMDgzsLpDRPkfElGgHakE=";
+      hash = "sha256-IHuNIxpdIqHV0SU08Jqf/OCEi+CqCHJz3K0d7YloVpU=";
       name = "i386_pentium4-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/i386_pentium4/telephony/packages.adb";
     };

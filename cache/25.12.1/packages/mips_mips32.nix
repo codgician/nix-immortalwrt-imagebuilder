@@ -8,7 +8,7 @@
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/base/";
     sourceInfo = {
-      hash = "sha256-83d8nPKyX6aD7ZTi820n08YJjZFXIGZGiV9tk9al0HQ=";
+      hash = "sha256-eVLIKHVawxqxkEhooSzIY9uPcS6xsHrpmcSp+ydCOjU=";
       name = "mips_mips32-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/luci/";
     sourceInfo = {
-      hash = "sha256-1wXKTBXHQ0Kalvs14ouRqAC2mFUIQpxOp5POcixxF2w=";
+      hash = "sha256-Fzm6tz6ScGuKEAqTFV6yhf/hRpxGet60eCmFRbe0j50=";
       name = "mips_mips32-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/packages/";
     sourceInfo = {
-      hash = "sha256-PsPcUxtvYY1w+XBlnLdGW/pGjqpqZx0U5oekkPzkDEY=";
+      hash = "sha256-FGdSn6a/yapY7quIccqahqyDqTTbns63XwWCzz/jT54=";
       name = "mips_mips32-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/routing/";
     sourceInfo = {
-      hash = "sha256-Q/BATzdaJxyRQSSFqztq4oG4E50e01InkVrmYis+xmQ=";
+      hash = "sha256-EZJ3xt0IqfTRTxLPs8y8wYjE+WDpBU6/dDCxNrs0Ygc=";
       name = "mips_mips32-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/telephony/";
     sourceInfo = {
-      hash = "sha256-+grIYlWOOvSP1GIW1IzPDB8N7qJetnvIRZvp6by8nlU=";
+      hash = "sha256-W+NOUPhg2uQgHlsU5YxZIXWSPwJcNtVQfX4hkb5gKTo=";
       name = "mips_mips32-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/mips_mips32/telephony/packages.adb";
     };

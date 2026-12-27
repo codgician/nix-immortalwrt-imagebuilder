@@ -1,14 +1,14 @@
 # 25.12.2 package feeds for arm_cortex-a7
 {
   sha256sums = {
-    hash = "sha256-kClTuCbB5qCAfh+iamTG25Z/v2wg5w3TVlEad1nYWAc=";
+    hash = "sha256-B3doXOkAiJOktb0sQ6hMayj6A+gzyhpV/NRq4EuOU7o=";
     name = "arm_cortex-a7-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/base/";
     sourceInfo = {
-      hash = "sha256-/zxG8lwAX+g8g5fHIPIj8GSW8bQHPI1RYYGQCpLr74E=";
+      hash = "sha256-so3hBxMmKN7541+8viJ6f5Kz5eokXBmn3aZpc2/LvpQ=";
       name = "arm_cortex-a7-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/luci/";
     sourceInfo = {
-      hash = "sha256-XEMdwyaQTUk0vgQO4Gw/DyibfVlJdU8Crj2jr+OQqkk=";
+      hash = "sha256-RL3Nj/lhNej0aSKVBZUoE+xcgcrWSJpMpiV9WL+moEg=";
       name = "arm_cortex-a7-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/packages/";
     sourceInfo = {
-      hash = "sha256-TN0dSRKIlcR4KtTTMBJ8W9A1MOdkrwT32/UWPO2r6eU=";
+      hash = "sha256-4ycCnZgw/cApIbIanoG+6Ll0YPVrx2elHOJAuOT6s+0=";
       name = "arm_cortex-a7-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/routing/";
     sourceInfo = {
-      hash = "sha256-PPkr64oI7UgYE5KzYB8GMEzRO9a1GC+y8D6tTWj+C8M=";
+      hash = "sha256-WovIb8xzBvbfeP2dGnBtRG+l/ZWx/aws0yfmxCynCo0=";
       name = "arm_cortex-a7-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/telephony/";
     sourceInfo = {
-      hash = "sha256-Hwc9WZ3boKzvRkKGy8CmCAinmJWzACM+kEiZwQun9u4=";
+      hash = "sha256-3D5LTJ9XDdVSG9CN7BRVgOgC/WL7ZDC2NhaS9URGTvA=";
       name = "arm_cortex-a7-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/arm_cortex-a7/telephony/packages.adb";
     };

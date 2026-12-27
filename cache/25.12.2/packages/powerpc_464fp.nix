@@ -1,14 +1,14 @@
 # 25.12.2 package feeds for powerpc_464fp
 {
   sha256sums = {
-    hash = "sha256-Av++8dY9cZGVEM+XXxoQlDWrnDxErA/nw79r7pNqzwI=";
+    hash = "sha256-+WT4w9kEBFvDg7imwNCxHPSriOv7IqfX5GUtuE3H9bE=";
     name = "powerpc_464fp-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/base/";
     sourceInfo = {
-      hash = "sha256-+o+sX3imHGEJIfRGI5gI8jw+6B/s7ggzYwajv55+a9A=";
+      hash = "sha256-XlEDOtfjGx/hueQvgTlsN2J7gleFl8Tiun4TwfkCKNg=";
       name = "powerpc_464fp-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/luci/";
     sourceInfo = {
-      hash = "sha256-TiQHP/a1rVlkJrDDNjTXun7CtI4cmK0lxSPR4Is/tW0=";
+      hash = "sha256-se4yQDKBSyn7Cl4GrE+IhhSYA3byfHXwQImpytQJYOI=";
       name = "powerpc_464fp-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/packages/";
     sourceInfo = {
-      hash = "sha256-fwSuWGesj0j8GnE76wUG+ev8o1qnDxGjYSBEgXzfGtU=";
+      hash = "sha256-JJJWpzgM5n3wifHNYe2smjZuTmy7mxPoVB0K5RgUums=";
       name = "powerpc_464fp-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/routing/";
     sourceInfo = {
-      hash = "sha256-hzHf/1nN48XOMsgpK8TEAoSf3I9cBrgp8ePdQBvF7NU=";
+      hash = "sha256-AdY+zbmmLLDWqGkiquh79RVDLK+oXmV5Ebr738JEIa0=";
       name = "powerpc_464fp-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/telephony/";
     sourceInfo = {
-      hash = "sha256-iDiZr7D390jjoA7gYzTXg3LYvJ5VWyAPyY1Lt1kaIO0=";
+      hash = "sha256-fz8HXS5CY6qrPTCiGRlv2DVTSbSCfhTmpYG2KZruXZw=";
       name = "powerpc_464fp-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.2/packages/powerpc_464fp/telephony/packages.adb";
     };

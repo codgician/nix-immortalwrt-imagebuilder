@@ -1,14 +1,14 @@
 # 25.12.0 package feeds for x86_64
 {
   sha256sums = {
-    hash = "sha256-3QZz7S5c2a+I5UVztS3D3UU9Lle9kKT/pSYBue4jSBo=";
+    hash = "sha256-3ZmLEDc3+dYsSNokNKBAosqGR28SffG2trhiYvsVqqQ=";
     name = "x86_64-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/base/";
     sourceInfo = {
-      hash = "sha256-SvUWxvWB4tSX3B9tCMQ4NlL9CmE57hRdSg+qDm4JVPs=";
+      hash = "sha256-KMexu0uBXRMwFpDgUuGcMhUB7cXfXtJI8n3kyLGWAIk=";
       name = "x86_64-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/luci/";
     sourceInfo = {
-      hash = "sha256-jEN1OsxX8jTlce2xBGaODGwIeuVo1PrPfyK6IV9M2A0=";
+      hash = "sha256-WZ7rYmx8G0EF/t32mEIKO71aSHITowx4YxGbGT58YM4=";
       name = "x86_64-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/packages/";
     sourceInfo = {
-      hash = "sha256-nKHFGmHVL2yx7GUpvbWJOMcPQWxfUwBUE4ZnLDTojRY=";
+      hash = "sha256-NEiuTpiQ8BY8AOdtDlgJrILC7BoekzENQBK+984OlJA=";
       name = "x86_64-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/routing/";
     sourceInfo = {
-      hash = "sha256-dIerx7dFcqh81iMVr8a/kR647hFzriTgQg5HoSWAjcs=";
+      hash = "sha256-UWVKeCKYgqL56pszkGi3cNIJlTLb/yonAXDIz2KS3nw=";
       name = "x86_64-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/telephony/";
     sourceInfo = {
-      hash = "sha256-IoKj5QTVY0rx9fCJv2q6p5dSN/yBDvEzcN3dxB/pfbU=";
+      hash = "sha256-xfupLfhkEH2QT3QnR+DUb5s3uYkF6SXOeUCZ+Q4ADdg=";
       name = "x86_64-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.0/packages/x86_64/telephony/packages.adb";
     };
