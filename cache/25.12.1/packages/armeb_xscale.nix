@@ -1,14 +1,14 @@
 # 25.12.1 package feeds for armeb_xscale
 {
   sha256sums = {
-    hash = "sha256-iZWAGN5tdPIwxrgSMsP5MEgw+JkINY94sos2F6VaDCs=";
+    hash = "sha256-tbL47p7hEnBUicZEn/3hZwxTW2QsWCDkiDrSC6s7JIc=";
     name = "armeb_xscale-sha256sums";
     url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/base/";
     sourceInfo = {
-      hash = "sha256-21ljBOVxKmwPTVzS850ko6YJrkFX/j6DAh5g0JR0rpA=";
+      hash = "sha256-i06PoPbjOgc8IO5s8xWEBUMUWgSxp8IsuEQQprFv0d4=";
       name = "armeb_xscale-base-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/luci/";
     sourceInfo = {
-      hash = "sha256-BB8bNNjiMbqMbYm3pB7ID1vCNTawJj5rYKzjscrODlA=";
+      hash = "sha256-1m2Q/KXSkYDu3DEbZTBW5Wbd1rSxjIYF04Mii1KIqqA=";
       name = "armeb_xscale-luci-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/packages/";
     sourceInfo = {
-      hash = "sha256-TOBP8OnZTA7xvSEJw324I22zTJKb/hbJRTVvxbNzBD8=";
+      hash = "sha256-pl5EEiO6aUz+34O6pST+bnAtLNe50XSbr804tRdulC0=";
       name = "armeb_xscale-packages-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-pGrZc0GZ0ruqufo3bRje4I1LsMYGUfIaOrFRCKXh4hg=";
+      hash = "sha256-Dgy/k+afsENZxqww/TUAKfoCBIUxSmS3ua8ufnhOZAs=";
       name = "armeb_xscale-routing-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-8fqmx6R5w5+R7mr20TOESThXvb2gYgQLvmHDZy2WgN4=";
+      hash = "sha256-svXGMIHOweOmjlA616g5hfnqR7O08BezEI3pe7Vwwc0=";
       name = "armeb_xscale-telephony-packages.adb";
       url = "https://downloads.immortalwrt.org/releases/25.12.1/packages/armeb_xscale/telephony/packages.adb";
     };
