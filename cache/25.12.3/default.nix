@@ -3,6 +3,7 @@
   targets.apm821xx.nand = import ./targets/apm821xx/nand/default.nix;
   targets.apm821xx.sata = import ./targets/apm821xx/sata/default.nix;
   targets.armsr.armv7 = import ./targets/armsr/armv7/default.nix;
+  targets.armsr.armv8 = import ./targets/armsr/armv8/default.nix;
   targets.at91.sam9x = import ./targets/at91/sam9x/default.nix;
   targets.at91.sama5 = import ./targets/at91/sama5/default.nix;
   targets.at91.sama7 = import ./targets/at91/sama7/default.nix;
@@ -52,6 +53,7 @@
   targets.mpc85xx.p1020 = import ./targets/mpc85xx/p1020/default.nix;
   targets.mpc85xx.p2020 = import ./targets/mpc85xx/p2020/default.nix;
   targets.mvebu.cortexa53 = import ./targets/mvebu/cortexa53/default.nix;
+  targets.mvebu.cortexa72 = import ./targets/mvebu/cortexa72/default.nix;
   targets.mvebu.cortexa9 = import ./targets/mvebu/cortexa9/default.nix;
   targets.mxs.generic = import ./targets/mxs/generic/default.nix;
   targets.octeon.generic = import ./targets/octeon/generic/default.nix;
